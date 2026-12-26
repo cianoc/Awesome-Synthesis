@@ -33,3 +33,4 @@ Name | Resource | Description
 -----| ----- | ------------
 [(https://codeberg.org/sciss/FScape)|FScape] Non RT synthesis tool for doing various sound manipulation things
 [(https://bipluk.com/)|bipluk] | Hardware Synths | Browser-native Web MIDI librarian for auditioning, cataloging, and backing up vintage synthesizer patch banks.
+[Chroma Audio Free VST Plugins](https://haidood.github.io/chroma-release/free-vst-plugins/) | Windows and macOS | Five permanently free native VST3, AU, and VST2 audio plugins for stereo widening, transient shaping, and sound design with no signup or iLok.
